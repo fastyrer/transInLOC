@@ -1,0 +1,19 @@
+{
+  "name": "transinloc",
+  "version": "0.1.0",
+  "description": "Fast local Wi-Fi file transfer between macOS, Windows, and Linux.",
+  "type": "module",
+  "bin": {
+    "transinloc": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node ./src/cli.js",
+    "send": "node ./src/cli.js send",
+    "receive": "node ./src/cli.js receive",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "license": "MIT"
+}
